@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Prince 👋
 
-<!--
-**Prince-2413/Prince-2413** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA student building practical software projects and learning by doing.
 
-Here are some ideas to get you started:
+## About me
+- 🔭 Currently building full-stack projects with **Python, FastAPI and React**
+- 🌱 Learning **DBMS, Data Structures, Web Development and Software Engineering**
+- 🎯 Goal: turn college concepts into real, well-documented projects
+- 🤝 Open to learning, collaboration and feedback
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+`Python` `FastAPI` `React` `JavaScript` `HTML` `CSS` `SQL` `Git` `GitHub`
+
+## Projects I'm building
+- 🤖 AI workspace with FastAPI + React
+- 🎓 Student Management System
+- 💰 Personal Expense Tracker
+- 📚 Library Management System
+- 🧩 DSA practice, organised by topic
+
+## Currently learning
+- Backend APIs and databases
+- Clean project structure and documentation
+- Writing READMEs that explain the problem, features and setup clearly
+
+> Building step by step, one project at a time.
