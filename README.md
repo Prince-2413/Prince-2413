@@ -1,26 +1,21 @@
 # Hi, I'm Prince 👋
 
-🎓 BCA student building practical software projects and learning by doing.
+🎓 Final-year BCA student at Acharya Institute of Technology, Bengaluru (2024-2027), building practical software projects and learning in public.
 
 ## About me
-- 🔭 Currently building full-stack projects with **Python, FastAPI and React**
+- 🔭 Building full-stack projects with **Python, FastAPI and React**
 - 🌱 Learning **DBMS, Data Structures, Web Development and Software Engineering**
-- 🎯 Goal: turn college concepts into real, well-documented projects
-- 🤝 Open to learning, collaboration and feedback
+- ☁️ Google Cloud Skills Boost Arcade participant for the last 2 years
+- 🎯 Open to opportunities in Bengaluru
 
 ## Tech I use
-`Python` `FastAPI` `React` `JavaScript` `HTML` `CSS` `SQL` `Git` `GitHub`
+`Python` `FastAPI` `React` `JavaScript` `HTML` `CSS` `SQL` `SQLite` `Git` `GitHub` `Google Cloud`
 
-## Projects I'm building
-- 🤖 AI workspace with FastAPI + React
-- 🎓 Student Management System
-- 💰 Personal Expense Tracker
-- 📚 Library Management System
-- 🧩 DSA practice, organised by topic
-
-## Currently learning
-- Backend APIs and databases
-- Clean project structure and documentation
-- Writing READMEs that explain the problem, features and setup clearly
+## Projects
+- 🤖 [AI Study Assistant](https://github.com/Prince-2413/ai-study-assistant) - notes to summary, flashcards and quiz (FastAPI)
+- 🎓 [Student Management System](https://github.com/Prince-2413/student-management-system) - Python + SQLite CRUD
+- 💰 [Expense Tracker](https://github.com/Prince-2413/expense-tracker) - category and monthly summaries
+- 📚 [Library Management System](https://github.com/Prince-2413/library-management-system) - issue/return with fines
+- 🧩 [DSA Practice](https://github.com/Prince-2413/dsa-practice) - organised by topic with complexity notes
 
 > Building step by step, one project at a time.
